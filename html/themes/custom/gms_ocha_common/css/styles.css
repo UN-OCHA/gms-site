@@ -1,6 +1,14 @@
 @import"//fonts.googleapis.com/css?family=Roboto:ital,wght@0,300%3B0,400%3B0,500%3B0,700%3B0,900%3B1,400%3B1,700&display=swap";
 @import url("//fonts.googleapis.com/css2?family=Roboto+Slab:wght@100;200;300;400;500;600;700;800;900&display=swap");
 
+/* CERF Page CSS */
+@font-face {
+  font-family: HumanitarianIconsV2;
+  src: url(webfonts/humanitarian-icons-v02.woff?9761083);
+  font-weight: normal;
+  font-style: normal;
+}
+
 html {
   font-family: sans-serif;
   -ms-text-size-adjust: 100%;
@@ -6939,17 +6947,9 @@ strong u {
   display: block;
 }
 
-/* CERF Page CSS */
-@font-face {
-  font-family: "humanitarian-icons-v02";
-  src: url("/themes/custom/gms_ocha_common/css/webfonts/humanitarian-icons-v02.eot?9761083");
-  src: url("/themes/custom/gms_ocha_common/css/webfonts/humanitarian-icons-v02.eot?9761083#iefix") format("embedded-opentype"), url("/themes/custom/gms_ocha_common/css/webfonts/humanitarian-icons-v02.woff?9761083") format("woff"), url("/themes/custom/gms_ocha_common/css/webfonts/humanitarian-icons-v02.ttf?9761083") format("truetype"), url("/themes/custom/gms_ocha_common/css/webfonts/humanitarian-icons-v02.svg?9761083#humanitarian-icons-v02") format("svg");
-  font-weight: normal;
-  font-style: normal;
-}
 
 .demo-icon {
-  font-family: "humanitarian-icons-v02";
+  font-family: HumanitarianIconsV2;
   font-style: normal;
   font-weight: normal;
   speak: never;
