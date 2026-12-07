@@ -6942,8 +6942,8 @@ strong u {
 /* CERF Page CSS */
 @font-face {
   font-family: "humanitarian-icons-v02";
-  src: url("webfonts/humanitarian-icons-v02.eot?9761083");
-  src: url("webfonts/humanitarian-icons-v02.eot?9761083#iefix") format("embedded-opentype"), url("webfonts/humanitarian-icons-v02.woff?9761083") format("woff"), url("webfonts/humanitarian-icons-v02.ttf?9761083") format("truetype"), url("webfonts/humanitarian-icons-v02.svg?9761083#humanitarian-icons-v02") format("svg");
+  src: url("/themes/custom/gms_ocha_common/css/webfonts/humanitarian-icons-v02.eot?9761083");
+  src: url("/themes/custom/gms_ocha_common/css/webfonts/humanitarian-icons-v02.eot?9761083#iefix") format("embedded-opentype"), url("/themes/custom/gms_ocha_common/css/webfonts/humanitarian-icons-v02.woff?9761083") format("woff"), url("/themes/custom/gms_ocha_common/css/webfonts/humanitarian-icons-v02.ttf?9761083") format("truetype"), url("/themes/custom/gms_ocha_common/css/webfonts/humanitarian-icons-v02.svg?9761083#humanitarian-icons-v02") format("svg");
   font-weight: normal;
   font-style: normal;
 }
