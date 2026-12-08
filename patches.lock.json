@@ -1,5 +1,5 @@
 {
-    "_hash": "086b231bb506eb9b8b97b3c14641d886ed4479f404334124c108e7dda403e6d9",
+    "_hash": "e07e27ce643f080f8f68713fba7a59e1e00e239f50c7d87371e7d201a4eb7f99",
     "patches": {
         "drupal/core": [
             {
@@ -18,6 +18,18 @@
                 "url": "PATCHES/core/3143617-28_0.patch",
                 "sha256": "1af4063f6958cfe6c397789cdd32b4ba5aef6e932197951ca3aed6c2a5d0b794",
                 "depth": 2,
+                "extra": {
+                    "provenance": "patches-file:composer.patches.json"
+                }
+            }
+        ],
+        "drupal/onomasticon": [
+            {
+                "package": "drupal/onomasticon",
+                "description": "Issue #3645035: Fix UTF-8 double-encoding in Onomasticon filter",
+                "url": "PATCHES/onomasticon/onomasticon-3645035-utf8-domdocument.patch",
+                "sha256": "6c8b364d20c9400813531ea08d7e5dda5cced49eb40c12d44a8c6c99a5fe278f",
+                "depth": 1,
                 "extra": {
                     "provenance": "patches-file:composer.patches.json"
                 }

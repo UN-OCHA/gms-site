@@ -1,0 +1,67 @@
+--- a/src/Plugin/Filter/FilterOnomasticon.php
++++ b/src/Plugin/Filter/FilterOnomasticon.php
+@@ -93,42 +93,17 @@
+       return new FilterProcessResult($text);
+     }
+ 
+-    // Use DOMDocument with libxml error handling
+-    libxml_use_internal_errors(true);
+-    $dom = new \DOMDocument('1.0', 'UTF-8');
+-    $dom->strictErrorChecking = false;
+-    $dom->recover = true;
+-
+-    // Wrap text in body tags to ensure proper parsing
+-    $wrappedText = '<html><body>' . $text . '</body></html>';
+-
+-    // Attempt to load HTML with error suppression
+-    $loadSuccess = $dom->loadHTML(
+-      $wrappedText,
+-      LIBXML_HTML_NOIMPLIED | LIBXML_HTML_NODEFDTD | LIBXML_NOERROR | LIBXML_NOWARNING
+-    );
+-
+-    // Check for loading errors
+-    if (!$loadSuccess) {
+-      $errors = libxml_get_errors();
+-      libxml_clear_errors();
+-
+-      // Log errors if needed
+-      if (!empty($errors)) {
+-        \Drupal::logger('onomasticon_filter')->warning('HTML parsing errors: @errors', [
+-          '@errors' => implode(', ', array_map(function ($error) {
+-            return $error->message;
+-          }, $errors))
+-        ]);
+-      }
+-
+-      // Fallback to original text if parsing fails
++    // Parse with Drupal's UTF-8-safe HTML5 helper. Native
++    // DOMDocument::loadHTML() treats multi-byte UTF-8 as ISO-8859-1 and
++    // double-encodes it on saveHTML().
++    // @see https://www.drupal.org/project/onomasticon/issues/3645035
++    $dom = Html::load($text);
++    $this->htmlDom = $dom;
++    $body = $dom->getElementsByTagName('body')->item(0);
++    if ($body === NULL) {
+       return new FilterProcessResult($text);
+     }
+ 
+-    // Get the body element
+-    $body = $dom->getElementsByTagName('body')->item(0);
+-
+     // Reset replacements array
+     $this->htmlReplacements = [];
+     $this->processedPaths = [];
+@@ -160,11 +135,8 @@
+       }
+     }
+ 
+-    // Export all "body" childes as HTML 5.
+-    $text = '';
+-    foreach ($body->childNodes as $childNode) {
+-      $text .= $dom->saveHTML($childNode);
+-    }
++    // Serialize body children with the same UTF-8-safe helper.
++    $text = Html::serialize($dom);
+     // Prepare return object.
+     $result = new FilterProcessResult($text);
+     // We force the cache to be cleared automatically on changes to the vocabulary.
