@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ae9b31312c5400a7306bfa7150358a02",
+    "content-hash": "ed2f92633116e717677068a68eb3896f",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -277,51 +277,6 @@
             },
             "time": "2025-06-01T13:48:30+00:00",
             "published-time": "2025-06-01T13:59:00+00:00"
-        },
-        {
-            "name": "ckeditor-plugin/colorbutton",
-            "version": "4.23.0",
-            "dist": {
-                "type": "zip",
-                "url": "https://download.ckeditor.com/colorbutton/releases/colorbutton_4.11.1.zip"
-            },
-            "type": "drupal-library"
-        },
-        {
-            "name": "ckeditor-plugin/fakeobjects",
-            "version": "4.23.0",
-            "dist": {
-                "type": "zip",
-                "url": "https://download.ckeditor.com/fakeobjects/releases/fakeobjects_4.16.2.zip"
-            },
-            "type": "drupal-library"
-        },
-        {
-            "name": "ckeditor-plugin/iframe",
-            "version": "4.23.0",
-            "dist": {
-                "type": "zip",
-                "url": "https://download.ckeditor.com/iframe/releases/iframe_4.16.2.zip"
-            },
-            "type": "drupal-library"
-        },
-        {
-            "name": "ckeditor-plugin/link",
-            "version": "4.23.0",
-            "dist": {
-                "type": "zip",
-                "url": "https://download.ckeditor.com/link/releases/link_4.17.2.zip"
-            },
-            "type": "drupal-library"
-        },
-        {
-            "name": "ckeditor-plugin/panelbutton",
-            "version": "4.23.0",
-            "dist": {
-                "type": "zip",
-                "url": "https://download.ckeditor.com/panelbutton/releases/panelbutton_4.11.1.zip"
-            },
-            "type": "drupal-library"
         },
         {
             "name": "composer/installers",

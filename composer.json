@@ -17,75 +17,10 @@
         {
             "type": "composer",
             "url": "https://asset-packagist.org"
-        },
-        {
-            "type": "package",
-            "package": {
-                "name": "ckeditor-plugin/colorbutton",
-                "version": "4.23.0",
-                "type": "drupal-library",
-                "dist": {
-                    "url": "https://download.ckeditor.com/colorbutton/releases/colorbutton_4.11.1.zip",
-                    "type": "zip"
-                }
-            }
-        },
-        {
-            "type": "package",
-            "package": {
-                "name": "ckeditor-plugin/panelbutton",
-                "version": "4.23.0",
-                "type": "drupal-library",
-                "dist": {
-                    "url": "https://download.ckeditor.com/panelbutton/releases/panelbutton_4.11.1.zip",
-                    "type": "zip"
-                }
-            }
-        },
-        {
-            "type": "package",
-            "package": {
-                "name": "ckeditor-plugin/iframe",
-                "type": "drupal-library",
-                "version": "4.23.0",
-                "dist": {
-                    "url": "https://download.ckeditor.com/iframe/releases/iframe_4.16.2.zip",
-                    "type": "zip"
-                }
-            }
-        },
-        {
-            "type": "package",
-            "package": {
-                "name": "ckeditor-plugin/fakeobjects",
-                "type": "drupal-library",
-                "version": "4.23.0",
-                "dist": {
-                    "url": "https://download.ckeditor.com/fakeobjects/releases/fakeobjects_4.16.2.zip",
-                    "type": "zip"
-                }
-            }
-        },
-        {
-            "type": "package",
-            "package": {
-                "name": "ckeditor-plugin/link",
-                "type": "drupal-library",
-                "version": "4.23.0",
-                "dist": {
-                    "url": "https://download.ckeditor.com/link/releases/link_4.17.2.zip",
-                    "type": "zip"
-                }
-            }
         }
     ],
     "require": {
         "php": ">=8.5",
-        "ckeditor-plugin/colorbutton": "^4.11",
-        "ckeditor-plugin/fakeobjects": "^4.16.2",
-        "ckeditor-plugin/iframe": "^4.16.2",
-        "ckeditor-plugin/link": "^4.17.2",
-        "ckeditor-plugin/panelbutton": "^4.11",
         "composer/installers": "^2",
         "cweagans/composer-patches": "^2.0",
         "drupal/acl": "^2.0@beta",
