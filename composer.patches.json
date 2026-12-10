@@ -7,14 +7,8 @@
         "drupal/mailcontrol": {
             "Automated Drupal 11 compatibility fixes - #3431785": "PATCHES/mailcontrol/mailcontrol-3431785-d11-compat-3.diff"
         },
-        "drupal/maintenance200": {
-            "D11 compatibility - #3431791": "PATCHES/maintenance200/maintenance200-D11-compatibility-3431791.patch"
-        },
         "drupal/onomasticon": {
             "Issue #3645035: Fix UTF-8 double-encoding in Onomasticon filter": "PATCHES/onomasticon/onomasticon-3645035-utf8-domdocument.patch"
-        },
-        "drupal/username_enumeration_prevention": {
-            "Avoid leaking the path via Drupal.settings json": "PATCHES/username_enumeration_prevention-user-login-block-form-3312288.patch"
         }
     }
 }

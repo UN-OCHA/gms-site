@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ed2f92633116e717677068a68eb3896f",
+    "content-hash": "19c3e328791debbb660028b6753f2ce7",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -4243,29 +4243,26 @@
         },
         {
             "name": "drupal/maintenance200",
-            "version": "2.1.0",
+            "version": "dev-2.x",
             "source": {
                 "type": "git",
                 "url": "https://git.drupalcode.org/project/maintenance200.git",
-                "reference": "8.x-2.1"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://ftp.drupal.org/files/projects/maintenance200-8.x-2.1.zip",
-                "reference": "8.x-2.1",
-                "shasum": "fc8ea60619b6b4682bade340e13fb4565d3a7e0c"
+                "reference": "ab93cef940c5da1ca3e3f91c327e554d193fccfa"
             },
             "require": {
-                "drupal/core": "^8 || ^9 || ^10 || ^11 || ^12"
+                "drupal/core": "^9.1 || ^10 || ^11"
             },
             "type": "drupal-module",
             "extra": {
+                "branch-alias": {
+                    "dev-2.x": "2.x-dev"
+                },
                 "drupal": {
-                    "version": "8.x-2.1",
-                    "datestamp": "1697195734",
+                    "version": "8.x-2.1+2-dev",
+                    "datestamp": "1790970071",
                     "security-coverage": {
-                        "status": "covered",
-                        "message": "Covered by Drupal's security advisory policy"
+                        "status": "not-covered",
+                        "message": "Dev releases are not covered by Drupal security advisories."
                     }
                 }
             },
@@ -4295,8 +4292,7 @@
             "homepage": "https://www.drupal.org/project/maintenance200",
             "support": {
                 "source": "https://git.drupalcode.org/project/maintenance200"
-            },
-            "published-time": "2023-10-13T11:15:21+00:00"
+            }
         },
         {
             "name": "drupal/media_entity_browser",
@@ -20015,6 +20011,7 @@
         "drupal/content_access": 5,
         "drupal/hook_event_dispatcher": 15,
         "drupal/login_destination": 10,
+        "drupal/maintenance200": 20,
         "drupal/menu_breadcrumb": 15,
         "drupal/openid_connect_windows_aad": 20,
         "drupal/pathologic": 15,

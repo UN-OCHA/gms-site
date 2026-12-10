@@ -8,21 +8,6 @@
     "chi-teck/drupal-code-generator": {
         "version": "1.33.1"
     },
-    "ckeditor-plugin/colorbutton": {
-        "version": "4.11.1"
-    },
-    "ckeditor-plugin/fakeobjects": {
-        "version": "4.16.2"
-    },
-    "ckeditor-plugin/iframe": {
-        "version": "4.16.2"
-    },
-    "ckeditor-plugin/link": {
-        "version": "4.17.2"
-    },
-    "ckeditor-plugin/panelbutton": {
-        "version": "4.11.1"
-    },
     "composer/ca-bundle": {
         "version": "1.2.11"
     },

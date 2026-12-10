@@ -1,5 +1,5 @@
 {
-    "_hash": "f5fb204008aae8b8eacb6fe1d48fb8928b926913ae6e61484a3ac0a4bdb51723",
+    "_hash": "03ffd84956fbf7b9163da18574d964787390efdbec441e0bce7647063809710b",
     "patches": {
         "drupal/core": [
             {
@@ -35,36 +35,12 @@
                 }
             }
         ],
-        "drupal/maintenance200": [
-            {
-                "package": "drupal/maintenance200",
-                "description": "D11 compatibility - #3431791",
-                "url": "PATCHES/maintenance200/maintenance200-D11-compatibility-3431791.patch",
-                "sha256": "a18c917b199168ded802407a11e2d9eb75b1933c75aea4e60701c3ba0f6ea623",
-                "depth": 1,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            }
-        ],
         "drupal/onomasticon": [
             {
                 "package": "drupal/onomasticon",
                 "description": "Issue #3645035: Fix UTF-8 double-encoding in Onomasticon filter",
                 "url": "PATCHES/onomasticon/onomasticon-3645035-utf8-domdocument.patch",
                 "sha256": "6c8b364d20c9400813531ea08d7e5dda5cced49eb40c12d44a8c6c99a5fe278f",
-                "depth": 1,
-                "extra": {
-                    "provenance": "patches-file:composer.patches.json"
-                }
-            }
-        ],
-        "drupal/username_enumeration_prevention": [
-            {
-                "package": "drupal/username_enumeration_prevention",
-                "description": "Avoid leaking the path via Drupal.settings json",
-                "url": "PATCHES/username_enumeration_prevention-user-login-block-form-3312288.patch",
-                "sha256": "d69c3af6d81a028ee001324682c5ddce14124632b4a83e240cd2f838905ede87",
                 "depth": 1,
                 "extra": {
                     "provenance": "patches-file:composer.patches.json"

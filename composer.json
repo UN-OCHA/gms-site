@@ -231,7 +231,7 @@
             "merge-extra": false
         },
         "drupal-lenient": {
-            "allowed-list": ["drupal/mailcontrol", "drupal/maintenance200"]
+            "allowed-list": ["drupal/mailcontrol"]
         }
     },
     "scripts": {
