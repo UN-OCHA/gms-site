@@ -4,11 +4,11 @@
             "Warning": "PATCHES/core/CoreError.patch",
             "https://www.drupal.org/project/drupal/issues/3143617": "PATCHES/core/3143617-28_0.patch"
         },
+        "drupal/mailcontrol": {
+            "Automated Drupal 11 compatibility fixes - #3431785": "PATCHES/mailcontrol/mailcontrol-3431785-d11-compat-3.diff"
+        },
         "drupal/onomasticon": {
             "Issue #3645035: Fix UTF-8 double-encoding in Onomasticon filter": "PATCHES/onomasticon/onomasticon-3645035-utf8-domdocument.patch"
-        },
-        "drupal/username_enumeration_prevention": {
-            "Avoid leaking the path via Drupal.settings json": "PATCHES/username_enumeration_prevention-user-login-block-form-3312288.patch"
         }
     }
 }

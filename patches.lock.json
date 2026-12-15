@@ -1,5 +1,5 @@
 {
-    "_hash": "e07e27ce643f080f8f68713fba7a59e1e00e239f50c7d87371e7d201a4eb7f99",
+    "_hash": "03ffd84956fbf7b9163da18574d964787390efdbec441e0bce7647063809710b",
     "patches": {
         "drupal/core": [
             {
@@ -23,24 +23,24 @@
                 }
             }
         ],
-        "drupal/onomasticon": [
+        "drupal/mailcontrol": [
             {
-                "package": "drupal/onomasticon",
-                "description": "Issue #3645035: Fix UTF-8 double-encoding in Onomasticon filter",
-                "url": "PATCHES/onomasticon/onomasticon-3645035-utf8-domdocument.patch",
-                "sha256": "6c8b364d20c9400813531ea08d7e5dda5cced49eb40c12d44a8c6c99a5fe278f",
+                "package": "drupal/mailcontrol",
+                "description": "Automated Drupal 11 compatibility fixes - #3431785",
+                "url": "PATCHES/mailcontrol/mailcontrol-3431785-d11-compat-3.diff",
+                "sha256": "349d3f85e0d11c3b1731793164aac2538e643b0f1003a1124265530652eaaf0c",
                 "depth": 1,
                 "extra": {
                     "provenance": "patches-file:composer.patches.json"
                 }
             }
         ],
-        "drupal/username_enumeration_prevention": [
+        "drupal/onomasticon": [
             {
-                "package": "drupal/username_enumeration_prevention",
-                "description": "Avoid leaking the path via Drupal.settings json",
-                "url": "PATCHES/username_enumeration_prevention-user-login-block-form-3312288.patch",
-                "sha256": "d69c3af6d81a028ee001324682c5ddce14124632b4a83e240cd2f838905ede87",
+                "package": "drupal/onomasticon",
+                "description": "Issue #3645035: Fix UTF-8 double-encoding in Onomasticon filter",
+                "url": "PATCHES/onomasticon/onomasticon-3645035-utf8-domdocument.patch",
+                "sha256": "6c8b364d20c9400813531ea08d7e5dda5cced49eb40c12d44a8c6c99a5fe278f",
                 "depth": 1,
                 "extra": {
                     "provenance": "patches-file:composer.patches.json"
