@@ -54,6 +54,7 @@ filters:
       onomasticon_repetition: ''
       onomasticon_ignorecase: false
       onomasticon_termlink: false
+      onomasticon_showsynonym: false
   filter_url:
     id: filter_url
     provider: filter
