@@ -88,6 +88,7 @@
         "drupal/stage_file_proxy": "^3",
         "drupal/superfish": "^1.6",
         "drupal/tb_megamenu": "^3.0@alpha",
+        "drupal/text_with_summary": "^1.0",
         "drupal/token": "^1.9",
         "drupal/token_filter": "^2.0",
         "drupal/tome": "^1.4",
